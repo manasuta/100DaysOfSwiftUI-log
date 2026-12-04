@@ -1,0 +1,14 @@
+{
+  "day": 9,
+  "codeHash": "878acd9dc65f48028bdebcd65e8294a2706523e7219b9c7e2cab0debbcaa3fa5",
+  "execution": {
+    "id": "5c2f9a39-7c27-4b5d-9ddc-1faa25a86947",
+    "createdAt": "2026-12-04T08:40:17.655Z",
+    "engine": "swift",
+    "codeHash": "878acd9dc65f48028bdebcd65e8294a2706523e7219b9c7e2cab0debbcaa3fa5",
+    "stdout": "",
+    "stderr": "<SwiftStudy>/exercises/Day-009/main.swift:1:8: error: no such module 'UIKit'\n 1 | import UIKit\n   |        `- error: no such module 'UIKit'\n 2 | \n 3 | //演習\n",
+    "exitCode": 1,
+    "durationMs": 359
+  }
+}
